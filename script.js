@@ -1,4 +1,4 @@
-// Get DOM elements
+// GEt the Dom elements
 const form = document.getElementById('contactForm');
 const submitBtn = document.getElementById('submitBtn');
 const successMessage = document.getElementById('successMessage');
